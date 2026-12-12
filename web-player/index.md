@@ -47,6 +47,6 @@ When navigating away from the full-screen player to manage server settings or vi
 ## How to Access the Web Player
 
 1. Join a voice channel in your Discord server.
-2. Visit [listune.app](https://listune.app) and log in with your Discord account.
+2. Visit [listune.party](https://listune.party) and log in with your Discord account.
 3. Select your server from the server list, then click **Music Player** in the sidebar.
 4. If the bot is active in voice, your player session synchronizes immediately via real-time WebSocket connection.

@@ -11,7 +11,7 @@ Listune is listed on Top.gg, the community directory for Discord bots. Voting su
 
 You can cast your vote every 12 hours at:
 
-- Direct Voting URL: [https://listune.app/topgg](https://listune.app/topgg)
+- Direct Voting URL: [https://listune.party/topgg](https://listune.party/topgg)
 - Official Top.gg Page: [https://top.gg/bot/928711702596423740/vote](https://top.gg/bot/928711702596423740/vote)
 
 ## What is Vote Lock?

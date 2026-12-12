@@ -2,7 +2,7 @@
 
 Official end-user documentation website for the Listune Discord Music Bot ecosystem, built with [Retype](https://retype.com).
 
-Live Documentation: [https://docs.listune.app](https://docs.listune.app)
+Live Documentation: [https://docs.listune.party](https://docs.listune.party)
 
 ---
 
@@ -185,13 +185,13 @@ Global settings are defined in [retype.yml](retype.yml):
 
 ## Official Links
 
-* Website: [https://listune.app](https://listune.app)
-* Dashboard: [https://listune.app/servers](https://listune.app/servers)
-* Documentation: [https://docs.listune.app](https://docs.listune.app)
-* Brand Book: [https://brandbook.listune.app](https://brandbook.listune.app)
-* Discord Bot Invite: [https://listune.app/invite](https://listune.app/invite)
+* Website: [https://listune.party](https://listune.party)
+* Dashboard: [https://listune.party/servers](https://listune.party/servers)
+* Documentation: [https://docs.listune.party](https://docs.listune.party)
+* Brand Book: [https://brandbook.listune.party](https://brandbook.listune.party)
+* Discord Bot Invite: [https://listune.party/invite](https://listune.party/invite)
 * Discord Support Server: [https://discord.gg/Bxrj3CYvPK](https://discord.gg/Bxrj3CYvPK)
-* Top.gg Voting: [https://listune.app/topgg](https://listune.app/topgg)
+* Top.gg Voting: [https://listune.party/topgg](https://listune.party/topgg)
 * Patreon: [https://www.patreon.com/c/listune](https://www.patreon.com/c/listune)
 
 ---

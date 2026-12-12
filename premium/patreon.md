@@ -14,7 +14,7 @@ To ensure your subscription is recognized immediately, your Discord account must
 1. Open **Patreon Settings** and navigate to **Connected Apps**.
 2. Locate **Discord** and click **Connect**.
 3. Authorize Patreon to identify your Discord User ID.
-4. Visit the official Listune Patreon campaign page: [https://www.patreon.com/c/listune](https://www.patreon.com/c/listune).
+4. Visit the official Listune Patreon campaign page: [https://www.patreon.com](https://www.patreon.com/c/listune).
 5. Select your preferred tier:
    - [Personal Plan ($2/mo)](https://www.patreon.com/checkout/listune?rid=22189390)
    - [Guild Basic Plan ($3/mo)](https://www.patreon.com/checkout/listune?rid=10026039)
@@ -28,4 +28,4 @@ To ensure your subscription is recognized immediately, your Discord account must
 
 ## Ko-fi Support Alternative
 
-Listune also accepts voluntary tips and supporter subscriptions through Ko-fi at [https://ko-fi.com/listune](https://ko-fi.com/listune). If you donate through Ko-fi, you can link your support using the transaction ID provided in your donation receipt.
+Listune also accepts voluntary tips and supporter subscriptions through Ko-fi at [https://ko-fi.com/francofrost](https://ko-fi.com/listune). If you donate through Ko-fi, you can link your support using the transaction ID provided in your donation receipt.

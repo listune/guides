@@ -11,7 +11,7 @@ To use Listune in your Discord server, you must invite the bot through the offic
 
 Always invite Listune through the official website redirect:
 
-- Canonical Invite URL: [https://listune.app/invite](https://listune.app/invite)
+- Canonical Invite URL: [https://listune.party/invite](https://listune.party/invite)
 
 Selecting this link directs you to the Discord OAuth2 application prompt where you select your target server. You must possess the **Manage Server** permission in that Discord guild to authorize new bots.
 

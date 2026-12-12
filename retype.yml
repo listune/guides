@@ -1,6 +1,6 @@
 input: .
 output: .retype
-url: https://docs.listune.app/
+url: https://docs.listune.party/
 exclude:
   - README.md
 
@@ -15,20 +15,20 @@ branding:
 
 links:
   - text: Web App
-    link: https://listune.app
+    link: https://listune.party
   - text: Bot Invite
-    link: https://listune.app/invite
+    link: https://listune.party/invite
   - text: Support Server
     link: https://discord.gg/Bxrj3CYvPK
   - text: Premium
-    link: https://listune.app/premium
+    link: https://listune.party/premium
 
 footer:
   copyright: "&copy; Copyright 2026 Listune. All rights reserved."
   links:
     - text: Server Dashboard
-      link: https://listune.app/servers
+      link: https://listune.party/servers
     - text: Terms of Service
-      link: https://listune.app/terms-of-service
+      link: https://listune.party/terms-of-service
     - text: Privacy Policy
-      link: https://listune.app/privacy-policy
+      link: https://listune.party/privacy-policy

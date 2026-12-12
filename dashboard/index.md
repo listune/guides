@@ -5,11 +5,11 @@ icon: columns
 
 # Web Dashboard
 
-Listune provides a web management interface at [listune.app](https://listune.app). Server owners and administrators can configure server behavior, customize player presentation, inspect analytics, and control live playback directly from any web browser.
+Listune provides a web management interface at [listune.party](https://listune.party). Server owners and administrators can configure server behavior, customize player presentation, inspect analytics, and control live playback directly from any web browser.
 
 ## Access and Authentication
 
-1. Navigate to [listune.app](https://listune.app).
+1. Navigate to [listune.party](https://listune.party).
 2. Click **Login with Discord** in the top navigation bar.
 3. Authorize the application via Discord OAuth2.
 4. Select the target server from your server selector list. Only servers where you possess the **Manage Server** permission will appear as manageable.

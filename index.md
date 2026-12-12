@@ -18,11 +18,11 @@ icon: home
 
 <div class="listune-quickbar">
   <span class="listune-quickbar-title">Quick Actions</span>
-  <a href="https://listune.app/invite" class="listune-btn-primary" target="_blank">
+  <a href="https://listune.party/invite" class="listune-btn-primary" target="_blank">
     <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.893.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
     Add to Discord
   </a>
-  <a href="https://listune.app/servers" class="listune-btn-secondary" target="_blank">
+  <a href="https://listune.party/servers" class="listune-btn-secondary" target="_blank">
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
     Server Dashboard
   </a>
@@ -30,7 +30,7 @@ icon: home
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg>
     Support Server
   </a>
-  <a href="https://listune.app/topgg" class="listune-btn-secondary" target="_blank">
+  <a href="https://listune.party/topgg" class="listune-btn-secondary" target="_blank">
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4"/><rect width="18" height="18" x="3" y="3" rx="2"/></svg>
     Top.gg Vote
   </a>
@@ -170,12 +170,12 @@ Explore documentation by topic:
 Listune provides three distinct ways to experience audio:
 
 1. **Discord Voice Channels**: Control playback in server voice channels using slash commands, prefix commands, or direct bot mentions.
-2. **Web Player & Dashboard**: Control queues, view live karaoke-style synchronized lyrics, and adjust volume in your browser at [listune.app/servers](https://listune.app/servers).
+2. **Web Player & Dashboard**: Control queues, view live karaoke-style synchronized lyrics, and adjust volume in your browser at [listune.party/servers](https://listune.party/servers).
 3. **Discord Embedded Activity**: Launch the embedded app directly inside Discord for interactive group listening in voice channels, direct messages, and group DMs.
 
 ## Brand Identity Showcase
 
-For official brand guidelines, vector logos, and color palettes, visit the [Listune Brand Book](https://brandbook.listune.app).
+For official brand guidelines, vector logos, and color palettes, visit the [Listune Brand Book](https://brandbook.listune.party).
 
 ## Official Resources
 
@@ -183,16 +183,16 @@ All verified public destinations across the Listune ecosystem:
 
 | Resource | Verified URL | Description |
 | --- | --- | --- |
-| **Listune Web App** | [https://listune.app](https://listune.app) | Main landing page, features overview, and web login. |
-| **Server Dashboard** | [https://listune.app/servers](https://listune.app/servers) | Server management portal, guild music controls, and settings. |
-| **Documentation** | [https://docs.listune.app](https://docs.listune.app) | Official user guide and technical command reference. |
-| **Brand Book** | [https://brandbook.listune.app](https://brandbook.listune.app) | Official visual identity standards, logo suite, and color palette. |
-| **Bot Invite** | [https://listune.app/invite](https://listune.app/invite) | Official Discord OAuth2 invite link to add Listune to your server. |
+| **Listune Web App** | [https://listune.party](https://listune.party) | Main landing page, features overview, and web login. |
+| **Server Dashboard** | [https://listune.party/servers](https://listune.party/servers) | Server management portal, guild music controls, and settings. |
+| **Documentation** | [https://docs.listune.party](https://docs.listune.party) | Official user guide and technical command reference. |
+| **Brand Book** | [https://brandbook.listune.party](https://brandbook.listune.party) | Official visual identity standards, logo suite, and color palette. |
+| **Bot Invite** | [https://listune.party/invite](https://listune.party/invite) | Official Discord OAuth2 invite link to add Listune to your server. |
 | **Support Server** | [https://discord.gg/Bxrj3CYvPK](https://discord.gg/Bxrj3CYvPK) | Community support server for assistance and announcements. |
-| **Top.gg Vote** | [https://listune.app/topgg](https://listune.app/topgg) | Voting page to unlock 12-hour voter privileges. |
+| **Top.gg Vote** | [https://listune.party/topgg](https://listune.party/topgg) | Voting page to unlock 12-hour voter privileges. |
 | **Patreon Subscriptions** | [https://www.patreon.com/c/listune](https://www.patreon.com/c/listune) | Membership portal for Personal and Guild subscriptions. |
 | **Ko-fi Donations** | [https://ko-fi.com/listune](https://ko-fi.com/listune) | Voluntary tips and financial support via Ko-fi. |
 | **GitHub Organization** | [https://github.com/listune](https://github.com/listune) | Public GitHub organization. |
-| **Support Email** | [mailto:support@listune.app](mailto:support@listune.app) | Official contact email for assistance and inquiries. |
+| **Support Email** | [mailto:support@listune.party](mailto:support@listune.party) | Official contact email for assistance and inquiries. |
 
 For detailed link specifications and demonstration videos, refer to [Official Links](resources/index.md).
