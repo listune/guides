@@ -26,7 +26,7 @@ icon: home
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
     Server Dashboard
   </a>
-  <a href="https://discord.gg/Bxrj3CYvPK" class="listune-btn-secondary" target="_blank">
+  <a href="https://discord.gg/cnp4NQJTAc" class="listune-btn-secondary" target="_blank">
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg>
     Support Server
   </a>
@@ -188,7 +188,7 @@ All verified public destinations across the Listune ecosystem:
 | **Documentation** | [https://docs.listune.party](https://docs.listune.party) | Official user guide and technical command reference. |
 | **Brand Book** | [https://brandbook.listune.party](https://brandbook.listune.party) | Official visual identity standards, logo suite, and color palette. |
 | **Bot Invite** | [https://listune.party/invite](https://listune.party/invite) | Official Discord OAuth2 invite link to add Listune to your server. |
-| **Support Server** | [https://discord.gg/Bxrj3CYvPK](https://discord.gg/Bxrj3CYvPK) | Community support server for assistance and announcements. |
+| **Support Server** | [https://discord.gg/cnp4NQJTAc](https://discord.gg/cnp4NQJTAc) | Community support server for assistance and announcements. |
 | **Top.gg Vote** | [https://listune.party/topgg](https://listune.party/topgg) | Voting page to unlock 12-hour voter privileges. |
 | **Patreon Subscriptions** | [https://www.patreon.com/c/listune](https://www.patreon.com/c/listune) | Membership portal for Personal and Guild subscriptions. |
 | **Ko-fi Donations** | [https://ko-fi.com/listune](https://ko-fi.com/listune) | Voluntary tips and financial support via Ko-fi. |

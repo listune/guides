@@ -190,7 +190,7 @@ Global settings are defined in [retype.yml](retype.yml):
 * Documentation: [https://docs.listune.party](https://docs.listune.party)
 * Brand Book: [https://brandbook.listune.party](https://brandbook.listune.party)
 * Discord Bot Invite: [https://listune.party/invite](https://listune.party/invite)
-* Discord Support Server: [https://discord.gg/Bxrj3CYvPK](https://discord.gg/Bxrj3CYvPK)
+* Discord Support Server: [https://discord.gg/cnp4NQJTAc](https://discord.gg/cnp4NQJTAc)
 * Top.gg Voting: [https://listune.party/topgg](https://listune.party/topgg)
 * Patreon: [https://www.patreon.com/c/listune](https://www.patreon.com/c/listune)
 
