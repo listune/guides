@@ -28,4 +28,4 @@ To ensure your subscription is recognized immediately, your Discord account must
 
 ## Ko-fi Support Alternative
 
-Listune also accepts voluntary tips and supporter subscriptions through Ko-fi at [Kofi SUpport](https://ko-fi.com/francofrost). If you donate through Ko-fi, you can link your support using the transaction ID provided in your donation receipt.
+Listune also accepts voluntary tips and supporter subscriptions through Ko-fi at [Kofi Support](https://ko-fi.com/francofrost). If you donate through Ko-fi, you can link your support using the transaction ID provided in your donation receipt.
