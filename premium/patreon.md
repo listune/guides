@@ -14,11 +14,11 @@ To ensure your subscription is recognized immediately, your Discord account must
 1. Open **Patreon Settings** and navigate to **Connected Apps**.
 2. Locate **Discord** and click **Connect**.
 3. Authorize Patreon to identify your Discord User ID.
-4. Visit the official Listune Patreon campaign page: [https://www.patreon.com](https://www.patreon.com/c/focus_10).
+4. Visit the official Listune Patreon campaign page: [https://www.patreon.com](https://www.patreon.com/c/listune).
 5. Select your preferred tier:
-   - [Personal Plan ($2/mo)](https://www.patreon.com/checkout/focus_10?rid=21731523)
-   - [Guild Basic Plan ($3/mo)](https://www.patreon.com/checkout/focus_10?rid=30315007)
-   - [Guild Plus Plan ($5/mo)](https://www.patreon.com/checkout/focus_10?rid=30315020)
+   - [Personal Plan ($2/mo)](https://www.patreon.com/checkout/listune?rid=21731523)
+   - [Guild Basic Plan ($3/mo)](https://www.patreon.com/checkout/listune?rid=30315007)
+   - [Guild Plus Plan ($5/mo)](https://www.patreon.com/checkout/listune?rid=30315020)
 
 ## How Synchronization Works
 

@@ -28,7 +28,7 @@ This directory collects all verified public links and official resources for the
 
 | Platform | Verified URL | Description |
 | --- | --- | --- |
-| **Patreon Page** | [https://www.patreon.com/](https://www.patreon.com/c/focus_10) | Main membership portal for Personal and Guild subscriptions. |
+| **Patreon Page** | [https://www.patreon.com/](https://www.patreon.com/c/listune) | Main membership portal for Personal and Guild subscriptions. |
 | **Ko-fi Donations** | [https://ko-fi.com/francofrost](https://ko-fi.com/francofrost) | Voluntary tips and donations via Ko-fi. |
 
 ## Video Demonstrations

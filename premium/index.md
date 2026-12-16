@@ -29,17 +29,17 @@ Listune provides Premium subscription plans for individuals and Discord communit
 ### Personal Plan ($2.00 / month)
 - **Scope**: User account only.
 - **Best for**: Individual listeners who use Listune across multiple Discord servers, Direct Messages, or the Web Player and want personal audio perks.
-- **Patreon Checkout**: [Subscribe to Personal](https://www.patreon.com/checkout/focus_10?rid=21731523)
+- **Patreon Checkout**: [Subscribe to Personal](https://www.patreon.com/checkout/listune?rid=21731523)
 
 ### Guild Basic Plan ($3.00 / month)
 - **Scope**: 1 Server Slot.
 - **Best for**: Server owners wanting 24/7 playback, custom bot branding, and unrestricted queue sizes for their entire community.
-- **Patreon Checkout**: [Subscribe to Guild Basic](https://www.patreon.com/checkout/focus_10?rid=30315007)
+- **Patreon Checkout**: [Subscribe to Guild Basic](https://www.patreon.com/checkout/listune?rid=30315007)
 
 ### Guild Plus Plan ($5.00 / month)
 - **Scope**: 3 Server Slots.
 - **Best for**: Multi-server networks, gaming clans, and esports communities requiring premium music across multiple guilds with unlimited queue capacities.
-- **Patreon Checkout**: [Subscribe to Guild Plus](https://www.patreon.com/checkout/focus_10?rid=30315020)
+- **Patreon Checkout**: [Subscribe to Guild Plus](https://www.patreon.com/checkout/listune?rid=30315020)
 
 ## Additional Guides
 
