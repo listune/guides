@@ -21,7 +21,7 @@ This directory collects all verified public links and official resources for the
 | Resource | Verified URL | Description |
 | --- | --- | --- |
 | **Bot Invite** | [https://listune.party/invite](https://listune.party/invite) | Official Discord OAuth2 invite link to add Listune to your server. |
-| **Support Server** | [https://discord.gg/Bxrj3CYvPK](https://discord.gg/cnp4NQJTAc) | Official Discord community support server for help and announcements. |
+| **Support Server** | [https://discord.gg/cnp4NQJTAc](https://discord.gg/cnp4NQJTAc) | Official Discord community support server for help and announcements. |
 | **Top.gg Vote** | [https://listune.party/topgg](https://listune.party/topgg) | Top.gg voting page to unlock 12-hour voter privileges. |
 
 ## Premium
